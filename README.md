@@ -8,4 +8,6 @@ python3 bazzite_system_diag_cli.py
 ```
 
 ## Support & Storefront
-- Storefront: https://github.io PayPal: https://paypal.me GitHub Sponsors: https://github.com
+- Storefront: https://Spaceman4u42.github.io
+- PayPal: https://paypal.me/JonathanDurbin111
+- GitHub Sponsors: https://github.com/sponsors/Spaceman4u42
